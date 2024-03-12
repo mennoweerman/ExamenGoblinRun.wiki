@@ -15,18 +15,9 @@ UI branches: UI/Naam/UINaam
 
 VFX: VFX/Naam/VFXNaam
 
+## Assets importeren
+### Models:
 
-De workflow is: 
-
-Developer maakt een branch aan genaamd feature/<Naam>/<FeatureNaam> 
-
-Developer werkt aan de gekozen to-do en commit tussendoor regelmatig via sourcetree/gitkraken 
-
-Als het klaar is, maakt de developer een merge request aan op github 
-
-De 2 andere developers die niet aan deze code hebben gewerkt kijken het na 
-
-Het wordt gemerged als er geen feedback meer is 
 
 Artists 
 
