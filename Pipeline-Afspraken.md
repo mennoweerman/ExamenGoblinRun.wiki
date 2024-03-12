@@ -9,9 +9,9 @@
 
 ## Naming Conventions
 ### Developers
-feature branches: feature / <Naam> / <FeatureNaam>
-UI branches: UI/<Naam>/<UINaam>
-VFX: VFX/<Naam>/<VFXNaam>
+feature branches: feature/Naam/FeatureNaam
+UI branches: UI/Naam/UINaam
+VFX: VFX/Naam/VFXNaam
 
 
 De workflow is: 
