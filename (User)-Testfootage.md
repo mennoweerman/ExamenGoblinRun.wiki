@@ -12,7 +12,9 @@ Was er iets onduidelijk of (te) moeilijk?
 Als je wat zou veranderen, wat zou dat dan zijn?
 
 ### User Test Video's
-De video's van de User Tests worden geüpload op YouTube. Ze worden op "Unlisted" gezet zodat alleen mensen met een link ernaartoe ze kunnen bekijken. Ze staan ingedeeld in afspeellijsten zodat de User Tests per sprint goed terug te vinden zijn.
+De video's van de User Tests worden geüpload op YouTube. Ze worden op "Unlisted" gezet zodat alleen mensen met een link ernaartoe ze kunnen bekijken. Ze staan ingedeeld in afspeellijsten zodat de User Tests per sprint goed terug te vinden zijn. 
+
+De naming van de video's doen we als volgt: "Goblin User Test <getal> - <Mechanic naam / algemeen> | Sprint <getal> | <datum van User Test>", bijvoorbeeld: "Goblin Run User Test 1 - Movement Mechanic | Sprint 1 | 29-02-2024".
 
 [Sprint 1](https://www.youtube.com/playlist?list=PLhgAD563ZjbgGTB3wHHlBBBJ2k-mg1m-Q) 
 
