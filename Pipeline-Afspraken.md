@@ -10,7 +10,9 @@
 ## Naming Conventions
 ### Developers
 feature branches: feature/Naam/FeatureNaam
+
 UI branches: UI/Naam/UINaam
+
 VFX: VFX/Naam/VFXNaam
 
 
