@@ -14,7 +14,7 @@ Was er iets onduidelijk of (te) moeilijk?
 Als je wat zou veranderen, wat zou dat dan zijn?
 
 ### User Test Video's
-De video's van de User Tests worden geüpload op YouTube. Ze worden op "Unlisted" gezet zodat alleen mensen met een link ernaartoe ze kunnen bekijken.
+De video's van de User Tests worden geüpload op YouTube. Ze worden op "Unlisted" gezet zodat alleen mensen met een link ernaartoe ze kunnen bekijken. Ze staan ingedeeld in afspeellijsten zodat de User Tests per sprint goed terug te vinden zijn.
 
 [Sprint 1](https://www.youtube.com/playlist?list=PLhgAD563ZjbgGTB3wHHlBBBJ2k-mg1m-Q) 
 
