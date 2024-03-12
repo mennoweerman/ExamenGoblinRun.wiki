@@ -3,3 +3,4 @@ In Goblin Run speel je als een Goblin die van de ridders moet ontsnappen. Als je
 Als speler kan je links of rechts op het scherm drukken om die kant op de roteren. De goblin rolt automatisch naar voren.
 
 Het level wordt automatisch gegenereerd terwijl er gespeelt wordt.
+
