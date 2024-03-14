@@ -1,3 +1,14 @@
 Voor de AI gebruiken wij navigation invokers. Dit is een optie in Unreal waarbij de pawn zijn eigen navmesh maakt om zich heen. Dit bespaart veel performance in plaats van een grote navmesh over de hele wereld te zetten.
 
 Voor het wanted systeem gebruiken wij een map waarin een enum en een struct in zitten. In het enum geven wij de namen van de waves mee en in de struct de movement snelheid en de hoeveelheid enemies. Nieuwe waves worden ingespawnt aan de hand van een timer die met elke wave hoger wordt.
+
+Voor de Speler maken wij gebruik van de unreal top down character. Waarmee we de Character movement component gebruiken om de speler constant vooruit te laten gaan maar waar je ook de speler naar link en rechts kan laten rollen. De speler langzaam op snelheid komen tot uiteindelijk zijn maximum snelheid. De speler zijn rol animatie is gebaseerd op hoe snel de speler beweegt. Je speler kan naar links en naar rechts bewegen door een widget die over het gehele scherm zit en waar twee knoppen de twee helfden van het scherm opnemen, waarbij de linker kant je naar links laat draaien en de rechterkant naar rechts.
+
+De Score word geregeld door de widget die jouw ingame stats laten zien. Als de speler een snelheid heeft onder een bepaald punt dan zal de speler geen bonus punten krijgen. En als de speler boven de benodigde snelheid zit zal zijn inkomende punten maal een multiplier vermedigvuldigt worden en de tekstkleur verandert worden om aan te duiden dat de speler extra punten krijgt.
+
+De spelerdeath word geregeld vanuit de speler, waarbij als de viand de speler aanraakt de speler een leven verliest. De speler kan om een vooral bepaald aantal seconden geraakt worden en als de speler geen levens meern heeft zal er een death event plaatsvinden. Hierin zal de game op pause worden gezet, vervolgens bekeken worden of er een nieuwe highscore behaald is. Als er een nieuwe higscore is word je highscore overschreven met de hogere score. Dan zal de death widget voor de speler naar voren komen doormiddel van de widget switcher en dan zal de death audio afspelen.
+
+De Main menu speelt zich af in een aparte scene van de rest van de game. Als de speler de game opstart komt automatisch de main menu naar voren. Hierop zal de main menu geluid afgespeeld worden voor zolang als de main menu op het scherm staat. Op de main menu staan twee knoppen. Met de start game knop word je naar het game level geladen en zal de game gaan afspelen. Bij de quit game knop zal de game afsluiten.
+
+Het Pause menu kan benadert worden door de pause knop terwijl het spel aan de gang is. Als de pause knop ingedukt is word de game op pause gezet en het pause menu laten zien. Op het pause scherm heb je twee knoppen. Met de resume knop zal je het spel weer verder laten gaan zodat je de game verder kan spelen. En met de return to title knop zal je terug gaan naar het main menu.
+
