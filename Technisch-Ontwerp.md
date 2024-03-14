@@ -1,1 +1,3 @@
 Voor de AI gebruiken wij navigation invokers. Dit is een optie in Unreal waarbij de pawn zijn eigen navmesh maakt om zich heen. Dit bespaart veel performance in plaats van een grote navmesh over de hele wereld te zetten.
+
+Voor het wanted systeem gebruiken wij een map waarin een enum en een struct in zitten. In het enum geven wij de namen van de waves mee en in de struct de movement snelheid en de hoeveelheid enemies. Nieuwe waves worden ingespawnt aan de hand van een timer die met elke wave hoger wordt.
