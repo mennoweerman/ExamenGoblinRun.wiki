@@ -26,9 +26,9 @@ Hier vind je de feedback terug die wij tijdens de User Tests hebben gekregen. Oo
 
 Video 1:
 
-[0:55 "Springen zou wel echt heel grappig zijn": ](https://m.youtube.com/watch?v=JhjVnNSaKAQ&list=PLhgAD563ZjbgGTB3wHHlBBBJ2k-mg1m-Q&index=1&pp=iAQB?t=55) niks aan gedaan, wij vinden dit niet in onze game passen.
+[0:55 "Springen zou wel echt heel grappig zijn": ](https://youtu.be/JhjVnNSaKAQ?list=PLhgAD563ZjbgGTB3wHHlBBBJ2k-mg1m-Q&t=55) niks aan gedaan, wij vinden dit niet in onze game passen.
 
-[2:26 "Een doel zou heel chill zijn, want dan heb je ook een motivatie om ergens naartoe te rollen": ](https://m.youtube.com/watch?v=JhjVnNSaKAQ&list=PLhgAD563ZjbgGTB3wHHlBBBJ2k-mg1m-Q&index=1&pp=iAQB%3Ft%3D55) als "doel" hebben we de score en highscore geimplementeerd. 
+[2:26 "Een doel zou heel chill zijn, want dan heb je ook een motivatie om ergens naartoe te rollen": ](https://youtu.be/JhjVnNSaKAQ?list=PLhgAD563ZjbgGTB3wHHlBBBJ2k-mg1m-Q&t=146) als "doel" hebben we de score en highscore geimplementeerd. 
 
 ### Sprint 2 
 
