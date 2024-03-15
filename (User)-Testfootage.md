@@ -24,6 +24,8 @@ Hier vind je de feedback terug die wij tijdens de User Tests hebben gekregen. Oo
 
 ### Sprint 1
 
+Video 1:
+
 [0:55 "Springen zou wel echt heel grappig zijn": ](https://m.youtube.com/watch?v=JhjVnNSaKAQ&list=PLhgAD563ZjbgGTB3wHHlBBBJ2k-mg1m-Q&index=1&pp=iAQB?t=55) niks aan gedaan, wij vinden dit niet in onze game passen.
 
 [2:26 "Een doel zou heel chill zijn, want dan heb je ook een motivatie om ergens naartoe te rollen": ](https://m.youtube.com/watch?v=JhjVnNSaKAQ&list=PLhgAD563ZjbgGTB3wHHlBBBJ2k-mg1m-Q&index=1&pp=iAQB%3Ft%3D55) als "doel" hebben we de score en highscore geimplementeerd. 
@@ -31,9 +33,12 @@ Hier vind je de feedback terug die wij tijdens de User Tests hebben gekregen. Oo
 ### Sprint 2 
 
 Video 1: 
+
 [0:50 "Ik denk dat het iets te sensitive is hoe snel je naar de zijkant beweegt": ](https://m.youtube.com/watch?v=N9Ar0xgAPu0&list=PLhgAD563ZjbjM85tl-VklCb3CvUCoAnR4&index=1&pp=iAQB) dit hebben we na de user tests aangepast, we hadden niet door dat er ergens tijdens het developmentproces de touch controls gebroken waren waardoor ze opeens heel sensitive waren.
 [1:13 "Nu ben ik mezelf kwijt, ik weet niet of jullie daar iets aan kunnen doen? Misschien geen huisjes op de hoeken plaatsen?": ](https://m.youtube.com/watch?v=N9Ar0xgAPu0&list=PLhgAD563ZjbjM85tl-VklCb3CvUCoAnR4&index=1&pp=iAQB) nog niks aan gedaan. Misschien in de toekomst camera-effecten maken waardoor huizen waar je achter zit transparant worden.
 
 Video 2: 
+
+
 
 
