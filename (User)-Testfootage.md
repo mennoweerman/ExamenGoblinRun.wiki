@@ -26,21 +26,23 @@ Hier vind je de feedback terug die wij tijdens de User Tests hebben gekregen. Oo
 
 Video 1:
 
-[0:55 "Springen zou wel echt heel grappig zijn": ](https://youtu.be/JhjVnNSaKAQ?list=PLhgAD563ZjbgGTB3wHHlBBBJ2k-mg1m-Q&t=55) niks aan gedaan, wij vinden dit niet in onze game passen.
+[0:55 "Springen zou wel echt heel grappig zijn":](https://youtu.be/JhjVnNSaKAQ?list=PLhgAD563ZjbgGTB3wHHlBBBJ2k-mg1m-Q&t=55) niks aan gedaan, wij vinden dit niet in onze game passen.
 
-[2:26 "Een doel zou heel chill zijn, want dan heb je ook een motivatie om ergens naartoe te rollen": ](https://youtu.be/JhjVnNSaKAQ?list=PLhgAD563ZjbgGTB3wHHlBBBJ2k-mg1m-Q&t=146) als "doel" hebben we de score en highscore geimplementeerd. 
+[2:26 "Een doel zou heel chill zijn, want dan heb je ook een motivatie om ergens naartoe te rollen":](https://youtu.be/JhjVnNSaKAQ?list=PLhgAD563ZjbgGTB3wHHlBBBJ2k-mg1m-Q&t=146) als "doel" hebben we de score en highscore geimplementeerd. 
 
 ### Sprint 2 
 
 Video 1: 
 
-[0:50 "Ik denk dat het iets te sensitive is hoe snel je naar de zijkant beweegt": ](https://m.youtube.com/watch?v=N9Ar0xgAPu0&list=PLhgAD563ZjbjM85tl-VklCb3CvUCoAnR4&index=1&pp=iAQB) dit hebben we na de user tests aangepast, we hadden niet door dat er ergens tijdens het developmentproces de touch controls gebroken waren waardoor ze opeens heel sensitive waren.
+[0:50 "Ik denk dat het iets te sensitive is hoe snel je naar de zijkant beweegt":](https://youtu.be/N9Ar0xgAPu0?list=PLhgAD563ZjbjM85tl-VklCb3CvUCoAnR4&t=50) dit hebben we na de user tests aangepast, we hadden niet door dat er ergens tijdens het developmentproces de touch controls gebroken waren waardoor ze opeens heel sensitive waren.
 
-[1:13 "Nu ben ik mezelf kwijt, ik weet niet of jullie daar iets aan kunnen doen? Misschien geen huisjes op de hoeken plaatsen?": ](https://m.youtube.com/watch?v=N9Ar0xgAPu0&list=PLhgAD563ZjbjM85tl-VklCb3CvUCoAnR4&index=1&pp=iAQB) nog niks aan gedaan. Misschien in de toekomst camera-effecten maken waardoor huizen waar je achter zit transparant worden.
+[1:13 "Nu ben ik mezelf kwijt, ik weet niet of jullie daar iets aan kunnen doen? Misschien geen huisjes op de hoeken plaatsen?":](https://youtu.be/N9Ar0xgAPu0?list=PLhgAD563ZjbjM85tl-VklCb3CvUCoAnR4&t=73) nog niks aan gedaan. Misschien in de toekomst camera-effecten maken waardoor huizen waar je achter zit transparant worden.
 
 Video 2: 
 
-[0:34 "Wat is de bedoeling?... dat wordt niet helemaal duidelijk": ](https://m.youtube.com/watch?v=XB0aJzzFb7o&list=PLhgAD563ZjbjM85tl-VklCb3CvUCoAnR4&index=3&pp=iAQB)
+[0:34 "Wat is de bedoeling?... dat wordt niet helemaal duidelijk": ](https://youtu.be/XB0aJzzFb7o?list=PLhgAD563ZjbjM85tl-VklCb3CvUCoAnR4&t=34)
 
-[0:44 "Wordt ik nou achterna gezeten of zijn ze mijn allies, dat weet ik ook niet": ](https://m.youtube.com/watch?v=XB0aJzzFb7o&list=PLhgAD563ZjbjM85tl-VklCb3CvUCoAnR4&index=3&pp=iAQB)
+[0:44 "Wordt ik nou achterna gezeten of zijn ze mijn allies, dat weet ik ook niet": ](https://youtu.be/XB0aJzzFb7o?list=PLhgAD563ZjbjM85tl-VklCb3CvUCoAnR4&t=44) op het beginscherm hebben we art neergezet van een "wanted" poster waar de goblin opstaat. Dit geeft de speler een indicatie van het feit dat ze weg moeten rennen van gevaar.
+
+
 
