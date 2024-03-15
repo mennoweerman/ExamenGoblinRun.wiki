@@ -1,1 +1,0 @@
-Onze product backlog is terug te vinden op [Trello](https://trello.com/b/7cC18FfN/proefproeve1).
