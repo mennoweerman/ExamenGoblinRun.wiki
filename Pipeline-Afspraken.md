@@ -22,4 +22,8 @@ We exporteren 3 textures: Basecolor, Normal en ORM (occlusion, roughness en meta
 
 ## Terug naar Blender 
 
-Terug in Blender maken we een copy van de low poly versie en combine we alle losse meshes tot 1. We zorgen ervoor dat de pivot in het midden van de mesh staat op de grond zodat ie niet zweeft of door de vloer zit, we zorgen er ook voor dat de mesh in het midden van de wereld staat (world origin). We maken ook zelf de collision met basic shapes. De benaming van de mesh en collision is als volgt: SM_Mesh (mesh) UCX_SM_Mesh (Collision). We geven de mesh een material met de naam: MI_Mesh. We exporteren dit allemaal in 1 FBX. We zorgen ervoor dat in de export settings –Y forward is en Z up. 
+Terug in Blender maken we een copy van de low poly versie en combinen we alle losse meshes tot 1. We zorgen ervoor dat de pivot in het midden van de mesh staat op de grond zodat hij niet zweeft of door de vloer zit, we zorgen er ook voor dat de mesh in het midden van de wereld staat (world origin). We maken ook zelf de collision met basic shapes. De benaming van de mesh en collision is als volgt: SM_Mesh (mesh) UCX_SM_Mesh (Collision). We geven de mesh een material met de naam: MI_Mesh. We exporteren dit allemaal in 1 FBX. We zorgen ervoor dat in de export settings –Y forward is en Z up. 
+
+## Importeren in Unreal Engine
+
+Als het geimporteerd wordt naar Unreal Engine is het enige wat er in de instellingen aangepast wordt dat er geen materials aangemaakt worden.
