@@ -28,13 +28,13 @@ Hier vind je de feedback terug die wij tijdens de User Tests hebben gekregen. Oo
 
 [0:55 "Springen zou wel echt heel grappig zijn":](https://youtu.be/JhjVnNSaKAQ?list=PLhgAD563ZjbgGTB3wHHlBBBJ2k-mg1m-Q&t=55) niks aan gedaan, wij vinden dit niet in onze game passen.
 
-[2:26 "Een doel zou heel chill zijn, want dan heb je ook een motivatie om ergens naartoe te rollen":](https://youtu.be/JhjVnNSaKAQ?list=PLhgAD563ZjbgGTB3wHHlBBBJ2k-mg1m-Q&t=146) als "doel" hebben we de score en highscore geimplementeerd. 
+[2:26 "Een doel zou heel chill zijn, want dan heb je ook een motivatie om ergens naartoe te rollen":](https://youtu.be/JhjVnNSaKAQ?list=PLhgAD563ZjbgGTB3wHHlBBBJ2k-mg1m-Q&t=146) als "doel" hebben we de score en highscore geimplementeerd. [User Story](https://trello.com/c/xNxNoKHY/37-us-5-als-speler-wil-ik-een-scorebord-hebben-om-mijn-score-bij-te-houden)
 
 ## Sprint 2 
 
 ### Video 1: 
 
-[0:50 "Ik denk dat het iets te sensitive is hoe snel je naar de zijkant beweegt":](https://youtu.be/N9Ar0xgAPu0?list=PLhgAD563ZjbjM85tl-VklCb3CvUCoAnR4&t=50) dit hebben we na de user tests aangepast, we hadden niet door dat er ergens tijdens het developmentproces de touch controls gebroken waren waardoor ze opeens heel sensitive waren.
+[0:50 "Ik denk dat het iets te sensitive is hoe snel je naar de zijkant beweegt":](https://youtu.be/N9Ar0xgAPu0?list=PLhgAD563ZjbjM85tl-VklCb3CvUCoAnR4&t=50) dit hebben we na de user tests aangepast, we hadden niet door dat er ergens tijdens het developmentproces de touch controls gebroken waren waardoor ze opeens heel sensitive waren. [To-Do](https://trello.com/c/SFYt6o5R/105-191-control-sensitivity-aanpassen)
 
 [1:13 "Nu ben ik mezelf kwijt, ik weet niet of jullie daar iets aan kunnen doen? Misschien geen huisjes op de hoeken plaatsen?":](https://youtu.be/N9Ar0xgAPu0?list=PLhgAD563ZjbjM85tl-VklCb3CvUCoAnR4&t=73) nog niks aan gedaan. Misschien in de toekomst camera-effecten maken waardoor huizen waar je achter zit transparant worden.
 
@@ -74,9 +74,10 @@ Hier vind je de feedback terug die wij tijdens de User Tests hebben gekregen. Oo
 
 ### Video 4: 
 
-[0:34 "Het draaien gaat heel snel":](https://youtu.be/ctQlLrC1PtI?list=PLhgAD563ZjbjM85tl-VklCb3CvUCoAnR4&t=34) dit hebben we na de user tests aangepast, we hadden niet door dat er ergens tijdens het developmentproces de touch controls gebroken waren waardoor ze opeens heel sensitive waren.
+[0:34 "Het draaien gaat heel snel":](https://youtu.be/ctQlLrC1PtI?list=PLhgAD563ZjbjM85tl-VklCb3CvUCoAnR4&t=34) dit hebben we na de user tests aangepast, we hadden niet door dat er ergens tijdens het developmentproces de touch controls gebroken waren waardoor ze opeens heel sensitive waren. [To-Do](https://trello.com/c/SFYt6o5R/105-191-control-sensitivity-aanpassen)
 
-[2:23 "Ik merk dat als ik een rondje ren, de wereld om mij heen despawnt en respawnt": ](https://youtu.be/ctQlLrC1PtI?list=PLhgAD563ZjbjM85tl-VklCb3CvUCoAnR4&t=143)
+
+[2:23 "Ik merk dat als ik een rondje ren, de wereld om mij heen despawnt en respawnt": ](https://youtu.be/ctQlLrC1PtI?list=PLhgAD563ZjbjM85tl-VklCb3CvUCoAnR4&t=143) de despawn afstand van tiles is omhoog gezet. [To-Do](https://trello.com/c/RhzZr4z2/106-192-despawn-afstand-van-tiles-omhoog-zetten)
 
 [5:51 "Het voelt niet alsof je er echt een reward uit krijgt":](https://youtu.be/ctQlLrC1PtI?list=PLhgAD563ZjbjM85tl-VklCb3CvUCoAnR4&t=351)
 
