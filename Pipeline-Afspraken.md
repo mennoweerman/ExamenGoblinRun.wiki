@@ -1,5 +1,4 @@
-## Algemeen
-### Programma's en Applicaties
+## Programma's en Applicaties
 * Unreal Engine 5.3.2
 * Sourcetree (windows gebruikers)
 * Gitkraken (linux gebruikers)
