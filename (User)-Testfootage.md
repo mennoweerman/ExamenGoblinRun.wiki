@@ -24,4 +24,4 @@ Hier vind je de feedback terug die wij tijdens de User Tests hebben gekregen. Oo
 
 ### Sprint 1
 
-[0:55 "Springen zou wel erg nice zijn": ](https://m.youtube.com/watch?v=JhjVnNSaKAQ&list=PLhgAD563ZjbgGTB3wHHlBBBJ2k-mg1m-Q&index=1&pp=iAQB?t=55) niks aan gedaan, wij vinden dit niet in onze game passen.
+[0:55 "Springen zou wel echt heel grappig zijn": ](https://m.youtube.com/watch?v=JhjVnNSaKAQ&list=PLhgAD563ZjbgGTB3wHHlBBBJ2k-mg1m-Q&index=1&pp=iAQB?t=55) niks aan gedaan, wij vinden dit niet in onze game passen.
