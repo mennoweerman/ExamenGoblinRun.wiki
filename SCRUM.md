@@ -10,4 +10,5 @@ Sprint 2: [Sprint_Retrospective_Sprint_2_240315_125740.pdf](https://github.com/m
 ## Notulen Sprint Planning
 
 Sprint 1: helaas niet genotuleerd
+
 Sprint 2: [Sprint_Planning_Sprint_2_240315_144103_1.pdf](https://github.com/mennoweerman/ExamenGoblinRun/files/14616167/Sprint_Planning_Sprint_2_240315_144103_1.pdf)
