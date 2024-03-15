@@ -40,37 +40,35 @@ Hier vind je de feedback terug die wij tijdens de User Tests hebben gekregen. Oo
 
 ### Video 2: 
 
-[0:34 "Wat is de bedoeling?... dat wordt niet helemaal duidelijk":](https://youtu.be/XB0aJzzFb7o?list=PLhgAD563ZjbjM85tl-VklCb3CvUCoAnR4&t=34)
-
 [0:44 "Wordt ik nou achterna gezeten of zijn ze mijn allies, dat weet ik ook niet":](https://youtu.be/XB0aJzzFb7o?list=PLhgAD563ZjbjM85tl-VklCb3CvUCoAnR4&t=44) op het beginscherm hebben we art neergezet van een "wanted" poster waar de goblin opstaat. Dit geeft de speler een indicatie van het feit dat ze weg moeten rennen van gevaar.
 
-[1:09 "Geen feedback of ik gehit ben":](https://youtu.be/XB0aJzzFb7o?list=PLhgAD563ZjbjM85tl-VklCb3CvUCoAnR4&t=69)
+[1:09 "Geen feedback of ik gehit ben":](https://youtu.be/XB0aJzzFb7o?list=PLhgAD563ZjbjM85tl-VklCb3CvUCoAnR4&t=69) dit hebben we onthouden voor later maar hier zullen we geen tijd meer voor hebben.
 
-[1:30 "De hitboxes zijn te groot, het klopt visueel niet":](https://youtu.be/XB0aJzzFb7o?list=PLhgAD563ZjbjM85tl-VklCb3CvUCoAnR4&t=90)
+[1:30 "De hitboxes zijn te groot, het klopt visueel niet":](https://youtu.be/XB0aJzzFb7o?list=PLhgAD563ZjbjM85tl-VklCb3CvUCoAnR4&t=90) dit hebben we onthouden voor later maar hier zullen we geen tijd meer voor hebben.
 
-[1:58 "Zijn er ook nog pickups? Dat zou ik wel verwachten":](https://youtu.be/XB0aJzzFb7o?list=PLhgAD563ZjbjM85tl-VklCb3CvUCoAnR4&t=119)
+[1:58 "Zijn er ook nog pickups? Dat zou ik wel verwachten":](https://youtu.be/XB0aJzzFb7o?list=PLhgAD563ZjbjM85tl-VklCb3CvUCoAnR4&t=119) dit hebben we onthouden voor later maar hier zullen we geen tijd meer voor hebben.
 
-[2:09 "Ik had verwacht dat de haybales destroyable waren":](https://youtu.be/XB0aJzzFb7o?list=PLhgAD563ZjbjM85tl-VklCb3CvUCoAnR4&t=129)
+[2:09 "Ik had verwacht dat de haybales destroyable waren":](https://youtu.be/XB0aJzzFb7o?list=PLhgAD563ZjbjM85tl-VklCb3CvUCoAnR4&t=129) dit hebben we onthouden voor later maar hier zullen we geen tijd meer voor hebben.
 
 [2:38 "Wel irritant dat ik niet over die kleine steentjes heen kan":](https://youtu.be/XB0aJzzFb7o?list=PLhgAD563ZjbjM85tl-VklCb3CvUCoAnR4&t=158)
 
-[3:05 "Ik zou misschien nog iets zoals powerups willen":](https://youtu.be/XB0aJzzFb7o?list=PLhgAD563ZjbjM85tl-VklCb3CvUCoAnR4&t=185)
+[3:05 "Ik zou misschien nog iets zoals powerups willen":](https://youtu.be/XB0aJzzFb7o?list=PLhgAD563ZjbjM85tl-VklCb3CvUCoAnR4&t=185) dit hebben we onthouden voor later maar hier zullen we geen tijd meer voor hebben.
 
-[3:29 "Ik zou hier een knop toevoegen dat je kan continuen. Buttons hebben ook geen visuele feedback wanneer je erop drukt":](https://youtu.be/XB0aJzzFb7o?list=PLhgAD563ZjbjM85tl-VklCb3CvUCoAnR4&t=204)
+[3:29 "Ik zou hier een knop toevoegen dat je kan continuen. Buttons hebben ook geen visuele feedback wanneer je erop drukt":](https://youtu.be/XB0aJzzFb7o?list=PLhgAD563ZjbjM85tl-VklCb3CvUCoAnR4&t=204) dit hebben we onthouden voor later maar hier zullen we geen tijd meer voor hebben.
 
 [4:26 "Ik hoor niks van de game, alleen muziek":](https://youtu.be/XB0aJzzFb7o?list=PLhgAD563ZjbjM85tl-VklCb3CvUCoAnR4&t=266) geluidsprioriteit/volumes moet(en) nog aangepast worden.
 
-[6:22 "Misschien ook een health bar van hoeveel hits je nog kan tanken":](https://youtu.be/XB0aJzzFb7o?list=PLhgAD563ZjbjM85tl-VklCb3CvUCoAnR4&t=382)
+[6:22 "Misschien ook een health bar van hoeveel hits je nog kan tanken":](https://youtu.be/XB0aJzzFb7o?list=PLhgAD563ZjbjM85tl-VklCb3CvUCoAnR4&t=382) dit hebben we onthouden voor later maar hier zullen we geen tijd meer voor hebben.
 
-[6:29  "Je zei dat het een beetje kaal lijkt, wat bedoel je daarmee?" ... "Het doel (punten scoren) voelt niet echt als een accomplishment":](https://youtu.be/XB0aJzzFb7o?list=PLhgAD563ZjbjM85tl-VklCb3CvUCoAnR4&t=390)
+[6:29  "Je zei dat het een beetje kaal lijkt, wat bedoel je daarmee?" ... "Het doel (punten scoren) voelt niet echt als een accomplishment":](https://youtu.be/XB0aJzzFb7o?list=PLhgAD563ZjbjM85tl-VklCb3CvUCoAnR4&t=390) dit hebben we onthouden voor later maar hier zullen we geen tijd meer voor hebben. We kunnen dit in de toekomst verhelpen door de speler nieuwe skins te laten kopen met zijn score.
 
 ### Video 3: 
 
-[0:52 "Ik hoop dat hier iets van powerups zitten ofzo":](https://youtu.be/omgLXxl9xRg?list=PLhgAD563ZjbjM85tl-VklCb3CvUCoAnR4&t=52)
+[0:52 "Ik hoop dat hier iets van powerups zitten ofzo":](https://youtu.be/omgLXxl9xRg?list=PLhgAD563ZjbjM85tl-VklCb3CvUCoAnR4&t=52) dit hebben we onthouden voor later maar hier zullen we geen tijd meer voor hebben.
 
 [3:47 "Ik zou iets meer obstakels neerzetten":](https://youtu.be/omgLXxl9xRg?list=PLhgAD563ZjbjM85tl-VklCb3CvUCoAnR4&t=227) dit hebben we behandeld door meer verschillende tiles te implementeren.
 
-[4:58 "De game-over duurt erg lang":](https://youtu.be/omgLXxl9xRg?list=PLhgAD563ZjbjM85tl-VklCb3CvUCoAnR4&t=298) de tijd voor de game-over hebben we verlaagd.
+[4:58 "De game-over duurt erg lang":](https://youtu.be/omgLXxl9xRg?list=PLhgAD563ZjbjM85tl-VklCb3CvUCoAnR4&t=298) de tijd voor de game-over hebben we verlaagd. [To-Do](https://trello.com/c/oEibSRTl/107-193-death-tijd-omlaag-zetten)
 
 ### Video 4: 
 
