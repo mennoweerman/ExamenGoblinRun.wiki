@@ -66,7 +66,7 @@ Hier vind je de feedback terug die wij tijdens de User Tests hebben gekregen. Oo
 
 [0:52 "Ik hoop dat hier iets van powerups zitten ofzo":](https://youtu.be/omgLXxl9xRg?list=PLhgAD563ZjbjM85tl-VklCb3CvUCoAnR4&t=52) dit hebben we onthouden voor later maar hier zullen we geen tijd meer voor hebben.
 
-[3:47 "Ik zou iets meer obstakels neerzetten":](https://youtu.be/omgLXxl9xRg?list=PLhgAD563ZjbjM85tl-VklCb3CvUCoAnR4&t=227) dit hebben we behandeld door meer verschillende tiles te implementeren.
+[3:47 "Ik zou iets meer obstakels neerzetten":](https://youtu.be/omgLXxl9xRg?list=PLhgAD563ZjbjM85tl-VklCb3CvUCoAnR4&t=227) dit hebben we behandeld door meer verschillende tiles te implementeren. Tijdens de test hadden we alleen maar placeholders erin staan. Het maken van meer verschillende tiles was onderdeel van de "echte" tiles maken. 
 
 [4:58 "De game-over duurt erg lang":](https://youtu.be/omgLXxl9xRg?list=PLhgAD563ZjbjM85tl-VklCb3CvUCoAnR4&t=298) de tijd voor de game-over hebben we verlaagd. [To-Do](https://trello.com/c/oEibSRTl/107-193-death-tijd-omlaag-zetten)
 
@@ -77,8 +77,8 @@ Hier vind je de feedback terug die wij tijdens de User Tests hebben gekregen. Oo
 
 [2:23 "Ik merk dat als ik een rondje ren, de wereld om mij heen despawnt en respawnt": ](https://youtu.be/ctQlLrC1PtI?list=PLhgAD563ZjbjM85tl-VklCb3CvUCoAnR4&t=143) de despawn afstand van tiles is omhoog gezet. [To-Do](https://trello.com/c/RhzZr4z2/106-192-despawn-afstand-van-tiles-omhoog-zetten)
 
-[5:51 "Het voelt niet alsof je er echt een reward uit krijgt":](https://youtu.be/ctQlLrC1PtI?list=PLhgAD563ZjbjM85tl-VklCb3CvUCoAnR4&t=351)
+[5:51 "Het voelt niet alsof je er echt een reward uit krijgt":](https://youtu.be/ctQlLrC1PtI?list=PLhgAD563ZjbjM85tl-VklCb3CvUCoAnR4&t=351) hier hebben wij i.v.m. de tijd nog niks aan gedaan. Ook hiervoor geldt dat we het in de toekomst op kunnen lossen door de speler skins te laten kopen met zijn score.
 
 ### Video 5: 
 
-[6:24 "Het is niet altijd duidelijk wat je fout doet als je dood gaat. Dat is niet motiverend voor de speler. Ik zou zelf iets meer beloning willen.":](https://youtu.be/ZqDizvlQX68?list=PLhgAD563ZjbjM85tl-VklCb3CvUCoAnR4&t=384)
+[6:24 "Het is niet altijd duidelijk wat je fout doet als je dood gaat. Dat is niet motiverend voor de speler. Ik zou zelf iets meer beloning willen.":](https://youtu.be/ZqDizvlQX68?list=PLhgAD563ZjbjM85tl-VklCb3CvUCoAnR4&t=384) hier hebben wij i.v.m. de tijd nog niks aan gedaan. Ook hiervoor geldt dat we het in de toekomst op kunnen lossen door de speler skins te laten kopen met zijn score.
