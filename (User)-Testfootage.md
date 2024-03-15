@@ -50,7 +50,7 @@ Hier vind je de feedback terug die wij tijdens de User Tests hebben gekregen. Oo
 
 [2:09 "Ik had verwacht dat de haybales destroyable waren":](https://youtu.be/XB0aJzzFb7o?list=PLhgAD563ZjbjM85tl-VklCb3CvUCoAnR4&t=129) dit hebben we onthouden voor later maar hier zullen we geen tijd meer voor hebben.
 
-[2:38 "Wel irritant dat ik niet over die kleine steentjes heen kan":](https://youtu.be/XB0aJzzFb7o?list=PLhgAD563ZjbjM85tl-VklCb3CvUCoAnR4&t=158)
+[2:38 "Wel irritant dat ik niet over die kleine steentjes heen kan":](https://youtu.be/XB0aJzzFb7o?list=PLhgAD563ZjbjM85tl-VklCb3CvUCoAnR4&t=158) hier hebben we (nog) niks mee gedaan, we hebben besproken dat we het niet nodig vinden voor nu en op de final art tiles kun je over kleine obstakels heen rollen als je genoeg snelheid hebt.
 
 [3:05 "Ik zou misschien nog iets zoals powerups willen":](https://youtu.be/XB0aJzzFb7o?list=PLhgAD563ZjbjM85tl-VklCb3CvUCoAnR4&t=185) dit hebben we onthouden voor later maar hier zullen we geen tijd meer voor hebben.
 
